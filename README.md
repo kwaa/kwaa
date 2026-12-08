@@ -15,11 +15,11 @@
   <br/>
 
 
-- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (today)
-- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (4 days ago)
+- [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (1 day ago)
+- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (1 day ago)
+- [sn0wm1x/ur](https://github.com/sn0wm1x/ur) - 🌨 SN0WM1X (Nix) User Repository. (1 day ago)
+- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (5 days ago)
 - [sn0wm1x/os](https://github.com/sn0wm1x/os) - 🌨 SN0WM1X (Nix) OS Configuration. (1 week ago)
-- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 week ago)
-- [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (1 week ago)
 
 </details>
 <details>
@@ -39,11 +39,11 @@
   <br/>
 
 
+- [sm8450: generic family on mainline 7.3.y for oneplus-negroni](https://github.com/armbian/build/pull/11756) on [armbian/build](https://github.com/armbian/build) (1 day ago)
+- [oneplus-negroni: add kwaa as maintainer](https://github.com/armbian/build/pull/11749) on [armbian/build](https://github.com/armbian/build) (1 day ago)
 - [feat: new post `introducing-verre`](https://github.com/moeru-ai/blog/pull/11) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (1 week ago)
 - [board-images: add OnePlus 10 Pro (oneplus-negroni)](https://github.com/armbian/armbian.github.io/pull/574) on [armbian/armbian.github.io](https://github.com/armbian/armbian.github.io) (2 weeks ago)
 - [board: add OnePlus 10 Pro (SM8450)](https://github.com/armbian/build/pull/11475) on [armbian/build](https://github.com/armbian/build) (2 weeks ago)
-- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.3](https://github.com/moeru-ai/airi/pull/3559) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (2 weeks ago)
-- [feat: load AGENTS.md instructions](https://github.com/moeru-ai/fwt/pull/3) on [moeru-ai/fwt](https://github.com/moeru-ai/fwt) (3 weeks ago)
 
 </details>
 <details>

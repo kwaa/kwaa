@@ -15,7 +15,7 @@
   <br/>
 
 
-- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 day ago)
+- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (today)
 - [sn0wm1x/ur](https://github.com/sn0wm1x/ur) - 🌨 SN0WM1X (Nix) User Repository. (1 week ago)
 - [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (1 week ago)
 - [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (1 week ago)
@@ -39,11 +39,11 @@
   <br/>
 
 
-- [refactor: migrate to xsai v1 beta](https://github.com/moeru-ai/airi/pull/3805) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 day ago)
-- [docs: add v1 migration guide and xsai-migrate-v1 skill](https://github.com/moeru-ai/xsai/pull/358) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
-- [feat(text)!: use data URLs for AudioPart and support Responses](https://github.com/moeru-ai/xsai/pull/357) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
-- [sm8450: generic family on mainline 7.3.y for oneplus-negroni](https://github.com/armbian/build/pull/11756) on [armbian/build](https://github.com/armbian/build) (1 week ago)
-- [oneplus-negroni: add kwaa as maintainer](https://github.com/armbian/build/pull/11749) on [armbian/build](https://github.com/armbian/build) (1 week ago)
+- [feat(text)!: remove the developer message role](https://github.com/moeru-ai/xsai/pull/370) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (today)
+- [feat(text)!: move instructions to providerOptions.responses](https://github.com/moeru-ai/xsai/pull/369) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (today)
+- [fix(text-messages): replay refusal Parts as text](https://github.com/moeru-ai/xsai/pull/368) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (today)
+- [feat(text)!: keep Responses item ids, phase and status in Part metadata](https://github.com/moeru-ai/xsai/pull/366) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (today)
+- [feat(text)!: move opaque reasoning data into providerMetadata](https://github.com/moeru-ai/xsai/pull/365) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (today)
 
 </details>
 <details>

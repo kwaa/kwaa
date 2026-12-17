@@ -15,8 +15,8 @@
   <br/>
 
 
-- [kwaa/skills](https://github.com/kwaa/skills) - kwaa&#39;s Agent Skills. (today)
-- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 day ago)
+- [kwaa/skills](https://github.com/kwaa/skills) - kwaa&#39;s Agent Skills. (1 day ago)
+- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (2 days ago)
 - [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (1 week ago)
 - [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (1 week ago)
 - [sn0wm1x/ur](https://github.com/sn0wm1x/ur) - 🌨 SN0WM1X (Nix) User Repository. (1 week ago)
@@ -39,11 +39,11 @@
   <br/>
 
 
-- [feat(text)!: remove the developer message role](https://github.com/moeru-ai/xsai/pull/370) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
-- [feat(text)!: move instructions to providerOptions.responses](https://github.com/moeru-ai/xsai/pull/369) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
-- [fix(text-messages): replay refusal Parts as text](https://github.com/moeru-ai/xsai/pull/368) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
-- [feat(text)!: keep Responses item ids, phase and status in Part metadata](https://github.com/moeru-ai/xsai/pull/366) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
-- [feat(text)!: move opaque reasoning data into providerMetadata](https://github.com/moeru-ai/xsai/pull/365) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
+- [feat(text)!: remove the developer message role](https://github.com/moeru-ai/xsai/pull/370) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (2 days ago)
+- [feat(text)!: move instructions to providerOptions.responses](https://github.com/moeru-ai/xsai/pull/369) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (2 days ago)
+- [fix(text-messages): replay refusal Parts as text](https://github.com/moeru-ai/xsai/pull/368) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (2 days ago)
+- [feat(text)!: keep Responses item ids, phase and status in Part metadata](https://github.com/moeru-ai/xsai/pull/366) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (2 days ago)
+- [feat(text)!: move opaque reasoning data into providerMetadata](https://github.com/moeru-ai/xsai/pull/365) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (2 days ago)
 
 </details>
 <details>
@@ -54,7 +54,7 @@
 - [2023 年 7 月：我最近在写什么](https://kwaa.dev/2023/07) (3 years ago)
 - [I 卡也要炼！本地运行 Stable Diffusion &amp; ComfyUI](https://kwaa.dev/stable-diffusion) (3 years ago)
 - [为红米 2 刷入 postmarketOS Edge &#43; GNOME Mobile](https://kwaa.dev/redmi2-pmos) (3 years ago)
-- [为 nRF52840 Dongle 刷入 CanoKey 固件](https://kwaa.dev/canokey-nrf52) (3 years ago)
+- [为 nRF52840 Dongle 刷入 CanoKey 固件](https://kwaa.dev/canokey-nrf52) (4 years ago)
 - [2022 总结](https://kwaa.dev/2023) (4 years ago)
 
 👉 read more at [./kwaa.dev](https://kwaa.dev)

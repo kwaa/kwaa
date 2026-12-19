@@ -15,11 +15,11 @@
   <br/>
 
 
-- [kwaa/skills](https://github.com/kwaa/skills) - kwaa&#39;s Agent Skills. (2 days ago)
-- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (3 days ago)
+- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (today)
+- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 day ago)
+- [kwaa/skills](https://github.com/kwaa/skills) - kwaa&#39;s Agent Skills. (3 days ago)
 - [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (1 week ago)
 - [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (1 week ago)
-- [sn0wm1x/ur](https://github.com/sn0wm1x/ur) - 🌨 SN0WM1X (Nix) User Repository. (1 week ago)
 
 </details>
 <details>
@@ -39,11 +39,11 @@
   <br/>
 
 
-- [feat(text)!: remove the developer message role](https://github.com/moeru-ai/xsai/pull/370) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (3 days ago)
-- [feat(text)!: move instructions to providerOptions.responses](https://github.com/moeru-ai/xsai/pull/369) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (3 days ago)
-- [fix(text-messages): replay refusal Parts as text](https://github.com/moeru-ai/xsai/pull/368) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (3 days ago)
-- [feat(text)!: keep Responses item ids, phase and status in Part metadata](https://github.com/moeru-ai/xsai/pull/366) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (3 days ago)
-- [feat(text)!: move opaque reasoning data into providerMetadata](https://github.com/moeru-ai/xsai/pull/365) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (3 days ago)
+- [feat(xsschema)!: modernize xsschema for 1.0](https://github.com/moeru-ai/xsai/pull/372) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
+- [fix(text-chat): accept one reasoning_details object](https://github.com/moeru-ai/xsai/pull/371) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (1 day ago)
+- [feat(text)!: remove the developer message role](https://github.com/moeru-ai/xsai/pull/370) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (4 days ago)
+- [feat(text)!: move instructions to providerOptions.responses](https://github.com/moeru-ai/xsai/pull/369) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (4 days ago)
+- [fix(text-messages): replay refusal Parts as text](https://github.com/moeru-ai/xsai/pull/368) on [moeru-ai/xsai](https://github.com/moeru-ai/xsai) (4 days ago)
 
 </details>
 <details>

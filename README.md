@@ -15,11 +15,11 @@
   <br/>
 
 
-- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 day ago)
+- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (today)
 - [togi-lang/togi](https://github.com/togi-lang/togi) -  (1 day ago)
-- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (1 day ago)
-- [kwaa/skills](https://github.com/kwaa/skills) - kwaa&#39;s Agent Skills. (2 days ago)
-- [kwaa/hypx](https://github.com/kwaa/hypx) - 🚀💨 Hypersonic, lightweight TypeScript building blocks. (2 days ago)
+- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (2 days ago)
+- [kwaa/skills](https://github.com/kwaa/skills) - kwaa&#39;s Agent Skills. (3 days ago)
+- [kwaa/hypx](https://github.com/kwaa/hypx) - 🚀💨 Hypersonic, lightweight TypeScript building blocks. (3 days ago)
 
 </details>
 <details>
@@ -39,11 +39,11 @@
   <br/>
 
 
-- [feat(engine): Season 12 bunker4/5 targeting follows engine 4.3 focusMax](https://github.com/Xerxes-2/overtick/pull/17) on [Xerxes-2/overtick](https://github.com/Xerxes-2/overtick) (1 day ago)
-- [feat(provider-inference): cache Claude prompts on the Messages API](https://github.com/moeru-ai/airi/pull/3900) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 day ago)
-- [feat(provider-inference,stage-ui,i18n): add an Anthropic Compatible provider](https://github.com/moeru-ai/airi/pull/3898) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 day ago)
-- [docs(agents): sync xsai skills to v1.0.0-beta.15](https://github.com/moeru-ai/airi/pull/3893) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 day ago)
-- [ci: run workspace tests with nextest](https://github.com/togi-lang/togi/pull/9) on [togi-lang/togi](https://github.com/togi-lang/togi) (2 days ago)
+- [feat(engine): Season 12 bunker4/5 targeting follows engine 4.3 focusMax](https://github.com/Xerxes-2/overtick/pull/17) on [Xerxes-2/overtick](https://github.com/Xerxes-2/overtick) (2 days ago)
+- [feat(provider-inference): cache Claude prompts on the Messages API](https://github.com/moeru-ai/airi/pull/3900) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (2 days ago)
+- [feat(provider-inference,stage-ui,i18n): add an Anthropic Compatible provider](https://github.com/moeru-ai/airi/pull/3898) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (2 days ago)
+- [docs(agents): sync xsai skills to v1.0.0-beta.15](https://github.com/moeru-ai/airi/pull/3893) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (2 days ago)
+- [ci: run workspace tests with nextest](https://github.com/togi-lang/togi/pull/9) on [togi-lang/togi](https://github.com/togi-lang/togi) (3 days ago)
 
 </details>
 <details>

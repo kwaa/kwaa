@@ -15,11 +15,11 @@
   <br/>
 
 
-- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (today)
-- [sn0wm1x/os](https://github.com/sn0wm1x/os) - 🌨 SN0WM1X (Nix) OS Configuration. (1 day ago)
-- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (1 day ago)
-- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (2 days ago)
-- [moeru-ai/ravu](https://github.com/moeru-ai/ravu) - 💖💝 Self-hosted AI Companion Agent with an Inner Life: Stays with you. Reaches out. Gets it done. (2 days ago)
+- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (1 day ago)
+- [sn0wm1x/os](https://github.com/sn0wm1x/os) - 🌨 SN0WM1X (Nix) OS Configuration. (2 days ago)
+- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (2 days ago)
+- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (3 days ago)
+- [moeru-ai/ravu](https://github.com/moeru-ai/ravu) - 💖💝 Self-hosted AI Companion Agent with an Inner Life: Stays with you. Reaches out. Gets it done. (3 days ago)
 
 </details>
 <details>
@@ -39,11 +39,11 @@
   <br/>
 
 
-- [docs(agents): update the agent-browser skill for AIRI](https://github.com/moeru-ai/airi/pull/3967) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 day ago)
-- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.5](https://github.com/moeru-ai/airi/pull/3966) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 day ago)
-- [feat: new post `introducing-ravu`](https://github.com/moeru-ai/blog/pull/12) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (2 days ago)
-- [feat(engine): Season 12 bunker4/5 targeting follows engine 4.3 focusMax](https://github.com/Xerxes-2/overtick/pull/17) on [Xerxes-2/overtick](https://github.com/Xerxes-2/overtick) (6 days ago)
-- [feat(provider-inference): cache Claude prompts on the Messages API](https://github.com/moeru-ai/airi/pull/3900) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (6 days ago)
+- [docs(agents): update the agent-browser skill for AIRI](https://github.com/moeru-ai/airi/pull/3967) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (2 days ago)
+- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.5](https://github.com/moeru-ai/airi/pull/3966) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (2 days ago)
+- [feat: new post `introducing-ravu`](https://github.com/moeru-ai/blog/pull/12) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (3 days ago)
+- [feat(engine): Season 12 bunker4/5 targeting follows engine 4.3 focusMax](https://github.com/Xerxes-2/overtick/pull/17) on [Xerxes-2/overtick](https://github.com/Xerxes-2/overtick) (1 week ago)
+- [feat(provider-inference): cache Claude prompts on the Messages API](https://github.com/moeru-ai/airi/pull/3900) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 week ago)
 
 </details>
 <details>

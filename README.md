@@ -15,11 +15,11 @@
   <br/>
 
 
-- [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (1 day ago)
-- [sn0wm1x/os](https://github.com/sn0wm1x/os) - 🌨 SN0WM1X (Nix) OS Configuration. (2 days ago)
-- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (3 days ago)
-- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (4 days ago)
-- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (5 days ago)
+- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 day ago)
+- [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (2 days ago)
+- [sn0wm1x/os](https://github.com/sn0wm1x/os) - 🌨 SN0WM1X (Nix) OS Configuration. (3 days ago)
+- [moeru-ai/airi](https://github.com/moeru-ai/airi) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama&#39;s altitude. Capable of realtime voice chat, Minecraft, Factorio playing. Web / macOS / Windows supported. (4 days ago)
+- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (5 days ago)
 
 </details>
 <details>
@@ -39,9 +39,9 @@
   <br/>
 
 
-- [docs(agents): update the agent-browser skill for AIRI](https://github.com/moeru-ai/airi/pull/3967) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (4 days ago)
-- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.5](https://github.com/moeru-ai/airi/pull/3966) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (4 days ago)
-- [feat: new post `introducing-ravu`](https://github.com/moeru-ai/blog/pull/12) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (5 days ago)
+- [docs(agents): update the agent-browser skill for AIRI](https://github.com/moeru-ai/airi/pull/3967) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (5 days ago)
+- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.5](https://github.com/moeru-ai/airi/pull/3966) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (5 days ago)
+- [feat: new post `introducing-ravu`](https://github.com/moeru-ai/blog/pull/12) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (6 days ago)
 - [feat(engine): Season 12 bunker4/5 targeting follows engine 4.3 focusMax](https://github.com/Xerxes-2/overtick/pull/17) on [Xerxes-2/overtick](https://github.com/Xerxes-2/overtick) (1 week ago)
 - [feat(provider-inference): cache Claude prompts on the Messages API](https://github.com/moeru-ai/airi/pull/3900) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 week ago)
 

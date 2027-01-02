@@ -15,11 +15,11 @@
   <br/>
 
 
-- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (1 day ago)
-- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (1 day ago)
-- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (1 day ago)
-- [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (3 days ago)
-- [sn0wm1x/os](https://github.com/sn0wm1x/os) - 🌨 SN0WM1X (Nix) OS Configuration. (4 days ago)
+- [togi-lang/togi](https://github.com/togi-lang/togi) -  (today)
+- [moeru-ai/xsai](https://github.com/moeru-ai/xsai) - 🤖💬 AI SDK, extra small. (2 days ago)
+- [moeru-ai/three-mmd](https://github.com/moeru-ai/three-mmd) - 🥬💃 Use MMD on Three.js (2 days ago)
+- [moeru-ai/blog](https://github.com/moeru-ai/blog) - 📃✍️ Moeru AI Blog (2 days ago)
+- [armbian/build](https://github.com/armbian/build) - The official build framework for the Armbian Linux distribution. This repository contains the complete toolchain and scripts required to compile custom OS images from source, including kernel configuration, U-Boot handling, and board-specific tweaks for various ARM and ARM64 single-board computers. (4 days ago)
 
 </details>
 <details>
@@ -39,9 +39,9 @@
   <br/>
 
 
-- [feat: new post `introducing-three-mmd`](https://github.com/moeru-ai/blog/pull/13) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (1 day ago)
-- [docs(agents): update the agent-browser skill for AIRI](https://github.com/moeru-ai/airi/pull/3967) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (6 days ago)
-- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.5](https://github.com/moeru-ai/airi/pull/3966) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (6 days ago)
+- [feat: new post `introducing-three-mmd`](https://github.com/moeru-ai/blog/pull/13) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (2 days ago)
+- [docs(agents): update the agent-browser skill for AIRI](https://github.com/moeru-ai/airi/pull/3967) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 week ago)
+- [chore(stage-ui-mmd): bump three-mmd to 0.2.0-beta.5](https://github.com/moeru-ai/airi/pull/3966) on [moeru-ai/airi](https://github.com/moeru-ai/airi) (1 week ago)
 - [feat: new post `introducing-ravu`](https://github.com/moeru-ai/blog/pull/12) on [moeru-ai/blog](https://github.com/moeru-ai/blog) (1 week ago)
 - [feat(engine): Season 12 bunker4/5 targeting follows engine 4.3 focusMax](https://github.com/Xerxes-2/overtick/pull/17) on [Xerxes-2/overtick](https://github.com/Xerxes-2/overtick) (1 week ago)
 
